@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReferX Network</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f4f6fb;
+color:#222;
+}
+header{
+background:#101a35;
+color:white;
+padding:25px 15px;
+text-align:center;
+}
+header h1{margin:0;font-size:30px}
+header p{margin:8px 0 0;color:#cbd5e1}
+nav{
+background:#172554;
+padding:13px;
+text-align:center;
+}
+nav a{
+color:white;
+text-decoration:none;
+margin:0 12px;
+font-weight:bold;
+}
+.hero{
+text-align:center;
+padding:45px 15px;
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+color:white;
+}
+.hero h2{font-size:30px;margin:0 0 12px}
+.hero p{font-size:16px}
+.search{
+width:90%;
+max-width:500px;
+padding:14px;
+border:0;
+border-radius:8px;
+margin-top:15px;
+font-size:16px;
+}
+.container{
+max-width:1000px;
+margin:30px auto;
+padding:15px;
+}
+.container h2{text-align:center}
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:18px;
+}
+.card{
+background:white;
+padding:22px;
+border-radius:12px;
+box-shadow:0 3px 12px #00000012;
+text-align:center;
+}
+.card h3{color:#1d4ed8}
+.card a{
+display:inline-block;
+background:#2563eb;
+color:white;
+padding:11px 20px;
+border-radius:7px;
+text-decoration:none;
+margin-top:10px;
+}
+footer{
+background:#101a35;
+color:white;
+text-align:center;
+padding:22px 12px;
+margin-top:35px;
+font-size:14px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>ReferX Network</h1>
+<p>Discover Referral Opportunities & Earn Rewards</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#programs">Programs</a>
+<a href="#about">About</a>
+</nav>
+
+<section class="hero">
+<h2>Welcome to ReferX Network</h2>
+<p>Explore technology, shopping, finance and other referral opportunities.</p>
+<input class="search" id="search" type="text"
+placeholder="Search referral programs..."
+onkeyup="searchPrograms()">
+</section>
+
+<div class="container" id="programs">
+<h2>Explore Referral Categories</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Shopping Referrals</h3>
+<p>Discover shopping referral offers.</p>
+<a href="#">Coming Soon</a>
+</div>
+
+<div class="card">
+<h3>Finance Referrals</h3>
+<p>Explore finance and banking referral offers.</p>
+<a href="#">Coming Soon</a>
+</div>
+
+<div class="card">
+<h3>Technology Referrals</h3>
+<p>Explore technology referral offers.</p>
+<a href="#">Coming Soon</a>
+</div>
+
+<div class="card">
+<h3>All Other Referrals</h3>
+<p>Discover more referral opportunities.</p>
+<a href="#">Coming Soon</a>
+</div>
+
+</div>
+</div>
+
+<div class="container" id="about">
+<h2>About ReferX Network</h2>
+<p style="text-align:center">
+ReferX Network is a platform designed to help users discover
+referral programs across different categories.
+</p>
+</div>
+
+<footer>
+<p>© 2026 ReferX Network</p>
+<p>Referral offers are subject to company terms and conditions.</p>
+</footer>
+
+<script>
+function searchPrograms(){
+let q=document.getElementById('search').value.toLowerCase();
+document.querySelectorAll('.card').forEach(card=>{
+card.style.display=
+card.innerText.toLowerCase().includes(q)?"block":"none";
+});
+}
+</script>
+
+</body>
+</html>
